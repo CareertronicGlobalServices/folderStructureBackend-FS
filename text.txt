@@ -1,0 +1,16 @@
+
+
+/// REST APIs 
+
+1.Get data for all users 
+JSON
+2.Get data for all usesr 
+HTML
+
+3.get req -- target particular ids /api/user/:id
+
+4.post -- new user creation 
+
+5.put /patch - update  /api/user/:id
+
+6 . delete - remove /api/user/:id 
